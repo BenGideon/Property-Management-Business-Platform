@@ -1,0 +1,1 @@
+@include('shared.show', ['heading' => 'Unit '.$unit->unit_number, 'fields' => ['Property' => $unit->property?->name, 'Building' => $unit->building?->name, 'Status' => $unit->status, 'Rent' => $unit->rent_amount]])

@@ -1,0 +1,1 @@
+@include('shared.show', ['heading' => 'Lease #'.$lease->id, 'fields' => ['Resident' => $lease->resident?->full_name, 'Unit' => $lease->unit?->unit_number, 'Start' => $lease->lease_start, 'End' => $lease->lease_end, 'Status' => $lease->status]])

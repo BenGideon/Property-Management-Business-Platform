@@ -1,0 +1,1 @@
+@include('shared.show', ['heading' => 'Payment #'.$payment->id, 'fields' => ['Resident' => $payment->resident?->full_name, 'Due' => $payment->amount_due, 'Paid' => $payment->amount_paid, 'Due Date' => $payment->due_date, 'Status' => $payment->status]])

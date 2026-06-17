@@ -1,0 +1,1 @@
+@include('shared.index', ['heading' => 'Vendors', 'records' => $vendors, 'columns' => ['Name', 'Category', 'Status'], 'fields' => ['name', 'category', 'status'], 'routePrefix' => 'vendors', 'createRoute' => route('vendors.create')])

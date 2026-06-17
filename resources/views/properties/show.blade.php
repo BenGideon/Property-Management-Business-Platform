@@ -1,0 +1,1 @@
+@include('shared.show', ['heading' => $property->name, 'fields' => ['Address' => $property->address, 'City' => $property->city, 'State' => $property->state, 'Zip' => $property->zip, 'Status' => $property->status]])

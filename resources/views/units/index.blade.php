@@ -1,0 +1,1 @@
+@include('shared.index', ['heading' => 'Units', 'records' => $units, 'columns' => ['Unit', 'Property', 'Status'], 'fields' => ['unit_number', 'property.name', 'status'], 'routePrefix' => 'units', 'createRoute' => route('units.create')])
