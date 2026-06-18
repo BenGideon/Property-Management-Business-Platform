@@ -2,6 +2,28 @@
 
 A portfolio-grade Laravel 11 application for property management operations: properties, buildings, units, residents, leases, vendors, work orders, payments, resident portal views, role-based access, REST APIs, service-layer business rules, and audit logging.
 
+## Screenshots
+
+### Marketing Home
+
+![Marketing home](docs/screenshots/homepage.png)
+
+### Authentication
+
+| Login | Register |
+| --- | --- |
+| ![Login page](docs/screenshots/login.png) | ![Register page](docs/screenshots/register.png) |
+
+### Operations
+
+| Dashboard | Properties |
+| --- | --- |
+| ![Operations dashboard](docs/screenshots/dashboard.png) | ![Properties index](docs/screenshots/properties.png) |
+
+### Work Order Board
+
+![Work order board](docs/screenshots/work-orders-board.png)
+
 ## Stack
 
 - PHP 8.2+
